@@ -5,6 +5,9 @@ description: "An honest look at Prolific as a freelance side income: how the pla
 categories: [Freelancing]
 tags: [prolific, freelancing, side-income, paid-studies, remote-work]
 pin: false
+image:
+  path: /assets/img/prolific-hero.jpg
+  alt: "Minimalist illustration of a laptop with academic research survey cards and payout motifs"
 ---
 
 Most paid survey sites are a grind. You spend ten minutes answering demographic questions only to get screened out at the end with a polite "sorry, you didn't qualify" and two cents for your trouble.
@@ -25,6 +28,8 @@ Two rules separate it from almost everything else in this space:
 That doesn't mean every study is exciting. You'll still click through psychology questionnaires, evaluate AI-generated responses, or play short decision-making games. The difference is that your time is respected.
 
 ## What the Pay Actually Looks Like
+
+![Fair pay floor and pre-screened eligibility on Prolific](/assets/img/prolific-pay-floor.jpg)
 
 Let's be realistic: Prolific is side money, not a replacement for freelance client work.
 
@@ -55,6 +60,8 @@ Prolific takes data quality seriously, and its automated checks don't leave much
 - **Use the Prolific Assistant extension.** Good studies fill up in seconds. The official browser extension pings you when a new study drops so you don't have to sit there refreshing the tab.
 
 ## Is It Worth Your Time?
+
+![A calm remote desk setup for completing short Prolific studies](/assets/img/prolific-workflow.jpg)
 
 If you already have a full plate of high-rate freelance work, Prolific won't move the needle. Your time is better spent pitching clients.
 
