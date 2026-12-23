@@ -5,6 +5,9 @@ description: "Crypto market update for November 15, 2026: Bitcoin trades near $6
 categories: [Crypto Markets, Market Analysis]
 tags: [crypto, bitcoin, ethereum, XRP, ETF, crypto-market, november-2026]
 pin: false
+image:
+  path: /assets/img/btc-selloff-hero.jpg
+  alt: "Minimalist illustration of downward candlestick bars and a fractured digital coin"
 ---
 
 Crypto markets remain under heavy pressure on **Sunday, November 15, 2026**. Bitcoin is trading around $64,500 in weekend market reports after briefly falling toward $62,000, while Ether has slipped to roughly $1,790. Selling has spread across major altcoins, and US spot Bitcoin ETFs have recorded seven consecutive trading sessions of net outflows.
@@ -25,11 +28,15 @@ Bitcoin’s market share tends to rise when investors sell smaller, more volatil
 
 ## ETF outflows point to weaker demand
 
+![Institutional ETF fund outflows illustration](/assets/img/btc-etf-outflows.jpg)
+
 US spot Bitcoin ETFs shed approximately **$829 million** during the week, extending their outflow streak to seven consecutive trading days. November outflows had reached about **$2.1 billion** in Decrypt’s November 15 report. Ethereum ETFs lost around **$336 million** for the week, though they recorded a small net inflow on Friday that ended a six-day outflow streak. Solana ETFs lost about $28 million over the same week.
 
 ETF flows are one measure of demand, not a complete account of every investor’s activity. Still, continued redemptions alongside falling prices suggest that these funds have not provided enough buying pressure to counter the current wave of selling. The next US trading sessions will show whether the outflow streak continues once ETF markets reopen.
 
 ## Macro pressure and leverage amplify volatility
+
+![Macroeconomic interest-rate pressure and crypto volatility illustration](/assets/img/btc-macro-pressure.jpg)
 
 Investors are also reassessing the outlook for US interest rates after inflation data came in hotter than expected. The Bureau of Labor Statistics reported that the Consumer Price Index rose **0.4% in October from September**, while core CPI increased 0.3% month over month. The figures have added to concern that the Federal Reserve may keep rates high or raise them, a backdrop that can weigh on demand for risk-sensitive assets.
 
